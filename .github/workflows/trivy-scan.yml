@@ -1,2 +1,3 @@
 image-ref: 'docker.io/my-app:10'
 image-ref: 'docker.io/my-app:18'
+image-ref: 'docker.io/my-app:20'
